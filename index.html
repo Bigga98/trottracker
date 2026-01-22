@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrotTracker - Tren smartere med GPS-tracking for trav</title>
+    <meta name="description" content="TrotTracker er et GPS-basert treningssystem for travhester. Få live kilometertid, mediotid, distanse og rundetider direkte på telefonen eller dedikert enhet.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-content">
+            <a href="#" class="logo">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"/>
+                    <path d="M12 6v6l4 2"/>
+                </svg>
+                <span>TrotTracker</span>
+            </a>
+
+            <nav class="nav-desktop">
+                <a href="#produkter">Produkter</a>
+                <a href="#funksjoner">Funksjoner</a>
+                <a href="#sammenlign">Sammenlign</a>
+                <a href="#priser">Priser</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#" class="btn-text">Logg inn</a>
+                <a href="#" class="btn-primary btn-small">Last ned appen</a>
+            </div>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Meny">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <!-- Mobile menu -->
+        <nav class="nav-mobile" id="mobileMenu">
+            <a href="#produkter">Produkter</a>
+            <a href="#funksjoner">Funksjoner</a>
+            <a href="#sammenlign">Sammenlign</a>
+            <a href="#priser">Priser</a>
+            <a href="#" class="btn-text">Logg inn</a>
+            <a href="#" class="btn-primary">Last ned appen</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Tren smartere med TrotTracker</h1>
+                <p class="hero-subtitle">Profesjonell GPS-tracking for travtrening. Se live kilometertid, mediotid og rundetider - alt synkronisert for analyse etterpå.</p>
+                <div class="hero-buttons">
+                    <a href="#" class="btn-primary btn-large">
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <polyline points="7,10 12,15 17,10"/>
+                            <line x1="12" y1="15" x2="12" y2="3"/>
+                        </svg>
+                        Last ned G3-appen
+                    </a>
+                    <a href="#produkter" class="btn-outline">Se produkter</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">5000+</span>
+                        <span class="stat-label">Aktive brukere</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">100K+</span>
+                        <span class="stat-label">Treningsøkter logget</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">4.8</span>
+                        <span class="stat-label">App Store rating</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="phone-frame">
+                    <!-- Glass reflection overlay -->
+                    <div class="phone-reflection"></div>
+
+                    <div class="phone-screen">
+                        <!-- Status bar -->
+                        <div class="status-bar">
+                            <span class="status-time">14:32</span>
+                            <div class="dynamic-island"></div>
+                            <div class="status-icons">
+                                <svg class="status-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 3C7.46 3 3.34 4.78.29 7.67c-.18.18-.29.43-.29.71 0 .28.11.53.29.71l11 11c.18.18.43.29.71.29.28 0 .53-.11.71-.29l11-11c.18-.18.29-.43.29-.71 0-.28-.11-.53-.29-.71C20.66 4.78 16.54 3 12 3z"/>
+                                </svg>
+                                <svg class="status-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M2 22h20V2z"/>
+                                </svg>
+                                <div class="battery-icon">
+                                    <div class="battery-level"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- App content -->
+                        <div class="app-content">
+                            <div class="app-header">TrotTracker G3</div>
+
+                            <div class="app-main-stat">
+                                <div class="app-stat-value-wrapper">
+                                    <span class="app-stat-value">1:27.5</span>
+                                </div>
+                                <div class="app-stat-label-wrapper">
+                                    <span class="live-indicator"></span>
+                                    <span class="app-stat-label">Kilometertid</span>
+                                </div>
+                            </div>
+
+                            <div class="app-stat-cards">
+                                <div class="app-stat-card">
+                                    <span class="app-stat-card-value">2.163</span>
+                                    <span class="app-stat-card-label">km</span>
+                                </div>
+                                <div class="app-stat-card">
+                                    <span class="app-stat-card-value">1:31.9</span>
+                                    <span class="app-stat-card-label">Medio</span>
+                                </div>
+                            </div>
+
+                            <div class="app-horse-selector">
+                                <span class="horse-icon">🐴</span>
+                                <span class="horse-name">Stall Nordlys</span>
+                                <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="6,9 12,15 18,9"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,60 C360,120 1080,0 1440,60 L1440,120 L0,120 Z" fill="#F8FAFC"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="produkter">
+        <div class="container">
+            <div class="section-header">
+                <h2>Velg din treningspartner</h2>
+                <p>Fra gratis mobilapp til dedikerte GPS-enheter - vi har løsningen som passer din trening.</p>
+            </div>
+
+            <div class="product-grid">
+                <!-- G3 App -->
+                <div class="product-card featured">
+                    <div class="product-badge">Mest populær</div>
+                    <div class="product-image">
+                        <div class="product-image-placeholder g3">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="5" y="2" width="14" height="20" rx="2"/>
+                                <line x1="12" y1="18" x2="12" y2="18.01" stroke-width="2"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>TrotTracker G3</h3>
+                        <p class="product-tagline">Alt du trenger i telefonen</p>
+                        <p class="product-description">Bruk telefonen som display med vår kraftige mobilapp. Viser live kilometertid, mediotid, distanse og rundetider. All data synkroniseres automatisk til nettsiden for analyse.</p>
+                        <ul class="product-features">
+                            <li>
+                                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20,6 9,17 4,12"/>
+                                </svg>
+                                Gratis å laste ned
+                            </li>
+                            <li>
+                                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20,6 9,17 4,12"/>
+                                </svg>
+                                Live GPS-data
+                            </li>
+                            <li>
+                                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20,6 9,17 4,12"/>
+                                </svg>
+                                Skysynkronisering
+                            </li>
+                        </ul>
+                        <a href="#" class="btn-primary">Last ned nå</a>
+                    </div>
+                </div>
+
+                <!-- G2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/trottracker-g2.jpg" alt="TrotTracker G2 GPS-enhet med gul ramme og display">
+                    </div>
+                    <div class="product-info">
+                        <h3>TrotTracker G2</h3>
+                        <p class="product-tagline">Dedikert display for sulky</p>
+                        <p class="product-description">Profesjonell GPS-enhet med display vinklet mot kusken. Robust design laget for alle værforhold. Perfekt for seriøse trenere.</p>
+                        <ul class="product-features">
+                            <li>
+                                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20,6 9,17 4,12"/>
+                                </svg>
+                                Dedikert display
+                            </li>
+                            <li>
+                                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20,6 9,17 4,12"/>
+                                </svg>
+                                Værbestandig
+                            </li>
+                            <li>
+                                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20,6 9,17 4,12"/>
+                                </svg>
+                                Lang batteritid
+                            </li>
+                        </ul>
+                        <a href="#" class="btn-secondary">Les mer</a>
+                    </div>
+                </div>
+
+                <!-- G1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/trottracker-g1.png" alt="TrotTracker G1 håndleddsenhet i svart">
+                    </div>
+                    <div class="product-info">
+                        <h3>TrotTracker G1</h3>
+                        <p class="product-tagline">Enkel håndleddsenhet</p>
+                        <p class="product-description">Kompakt og lett håndleddsenhet for grunntrening. Enkelt display med de viktigste dataene. Ideell for daglig trening.</p>
+                        <ul class="product-features">
+                            <li>
+                                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20,6 9,17 4,12"/>
+                                </svg>
+                                Kompakt design
+                            </li>
+                            <li>
+                                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20,6 9,17 4,12"/>
+                                </svg>
+                                Enkel å bruke
+                            </li>
+                            <li>
+                                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20,6 9,17 4,12"/>
+                                </svg>
+                                Lett og behagelig
+                            </li>
+                        </ul>
+                        <a href="#" class="btn-secondary">Les mer</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Arm Case -->
+            <div class="accessory-section">
+                <div class="accessory-content">
+                    <div class="accessory-text">
+                        <span class="accessory-label">Tilbehør</span>
+                        <h3>Arm Case</h3>
+                        <p>Fest telefonen trygt på armen under trening. Perfekt tilbehør for G3-appen. Justerbar stropp som passer alle.</p>
+                        <a href="#" class="btn-text-arrow">
+                            Se tilbehør
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="accessory-image">
+                        <img src="images/arm-case.jpg" alt="Arm Case for telefon">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="funksjoner">
+        <div class="container">
+            <div class="section-header">
+                <h2>TrotTracker G3 - Alt du trenger i telefonen</h2>
+                <p>Kraftige funksjoner som hjelper deg å trene smartere og følge utviklingen over tid.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12,6 12,12 16,14"/>
+                        </svg>
+                    </div>
+                    <h3>Live data</h3>
+                    <p>Se kilometertid, mediotid og distanse i sanntid mens du trener. Stort, lesbart display optimalisert for bruk utendørs.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                            <polyline points="7.5,4.21 12,6.81 16.5,4.21"/>
+                            <polyline points="7.5,19.79 7.5,14.6 3,12"/>
+                            <polyline points="21,12 16.5,14.6 16.5,19.79"/>
+                            <polyline points="3.27,6.96 12,12.01 20.73,6.96"/>
+                            <line x1="12" y1="22.08" x2="12" y2="12"/>
+                        </svg>
+                    </div>
+                    <h3>Skysynkronisering</h3>
+                    <p>All treningsdata lagres automatisk i skyen. Få tilgang til historikk og analyser fra nettsiden når som helst.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3>Hesteliste</h3>
+                    <p>Administrer flere hester enkelt. Velg hest før trening og få individuell statistikk og fremgang for hver enkelt.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="18" y1="20" x2="18" y2="10"/>
+                            <line x1="12" y1="20" x2="12" y2="4"/>
+                            <line x1="6" y1="20" x2="6" y2="14"/>
+                        </svg>
+                    </div>
+                    <h3>Analyse over tid</h3>
+                    <p>Se utviklingen med detaljerte grafer og statistikk. Sammenlign økter og følg fremgangen til hver hest.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                        </svg>
+                    </div>
+                    <h3>Rundetider</h3>
+                    <p>Automatisk registrering av rundetider på travbaner. Se hvor fort hver runde var og analyser treningsøkten i detalj.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <h3>Trygg lagring</h3>
+                    <p>Dine data er trygge hos oss. Kryptert lagring og daglig backup sikrer at du aldri mister verdifull treningshistorikk.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <section class="comparison" id="sammenlign">
+        <div class="container">
+            <div class="section-header">
+                <h2>Sammenlign modellene</h2>
+                <p>Finn den løsningen som passer best til din treningshverdag.</p>
+            </div>
+
+            <div class="comparison-table-wrapper">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th></th>
+                            <th>
+                                <div class="th-content">
+                                    <span class="model-name">G3 App</span>
+                                    <span class="model-badge">Gratis</span>
+                                </div>
+                            </th>
+                            <th>
+                                <div class="th-content">
+                                    <span class="model-name">G2</span>
+                                    <span class="model-price">kr 2.990,-</span>
+                                </div>
+                            </th>
+                            <th>
+                                <div class="th-content">
+                                    <span class="model-name">G1</span>
+                                    <span class="model-price">kr 1.490,-</span>
+                                </div>
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="feature-name">Display</td>
+                            <td>Telefon</td>
+                            <td>Dedikert LCD</td>
+                            <td>Kompakt LED</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">GPS-nøyaktighet</td>
+                            <td>Høy (telefon)</td>
+                            <td>Veldig høy</td>
+                            <td>Høy</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Synkronisering</td>
+                            <td>
+                                <svg class="table-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                                    <polyline points="20,6 9,17 4,12"/>
+                                </svg>
+                            </td>
+                            <td>
+                                <svg class="table-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                                    <polyline points="20,6 9,17 4,12"/>
+                                </svg>
+                            </td>
+                            <td>
+                                <svg class="table-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                                    <line x1="18" y1="6" x2="6" y2="18"/>
+                                    <line x1="6" y1="6" x2="18" y2="18"/>
+                                </svg>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Batteritid</td>
+                            <td>Avh. av telefon</td>
+                            <td>12+ timer</td>
+                            <td>8+ timer</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-name">Værbestandig</td>
+                            <td>Avh. av telefon</td>
+                            <td>IP67</td>
+                            <td>IP65</td>
+                        </tr>
+                        <tr class="highlight-row">
+                            <td class="feature-name">Best for</td>
+                            <td>Alle som vil komme i gang</td>
+                            <td>Profesjonelle trenere</td>
+                            <td>Hobbytrening</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="priser">
+        <div class="container">
+            <div class="section-header">
+                <h2>Kom i gang gratis</h2>
+                <p>Last ned G3-appen og start med 30 dager gratis Premium. Fortsett gratis eller oppgrader for full funksjonalitet.</p>
+            </div>
+
+            <div class="pricing-cards">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Gratis</h3>
+                        <div class="price">
+                            <span class="price-amount">kr 0</span>
+                            <span class="price-period">for alltid</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20,6 9,17 4,12"/>
+                            </svg>
+                            Live GPS-tracking
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20,6 9,17 4,12"/>
+                            </svg>
+                            Siste 10 økter lagret
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20,6 9,17 4,12"/>
+                            </svg>
+                            Grunnleggende statistikk
+                        </li>
+                        <li class="disabled">
+                            <svg class="x-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="18" y1="6" x2="6" y2="18"/>
+                                <line x1="6" y1="6" x2="18" y2="18"/>
+                            </svg>
+                            Ubegrenset lagring
+                        </li>
+                        <li class="disabled">
+                            <svg class="x-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="18" y1="6" x2="6" y2="18"/>
+                                <line x1="6" y1="6" x2="18" y2="18"/>
+                            </svg>
+                            Avanserte analyser
+                        </li>
+                    </ul>
+                    <a href="#" class="btn-secondary">Last ned gratis</a>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="pricing-badge">Anbefalt</div>
+                    <div class="pricing-header">
+                        <h3>Premium</h3>
+                        <div class="price">
+                            <span class="price-amount">kr 39,-</span>
+                            <span class="price-period">per måned</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20,6 9,17 4,12"/>
+                            </svg>
+                            Alt i Gratis, pluss:
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20,6 9,17 4,12"/>
+                            </svg>
+                            Ubegrenset treningslagring
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20,6 9,17 4,12"/>
+                            </svg>
+                            Avanserte analyser og grafer
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20,6 9,17 4,12"/>
+                            </svg>
+                            Eksport av data
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20,6 9,17 4,12"/>
+                            </svg>
+                            Prioritert support
+                        </li>
+                    </ul>
+                    <a href="#" class="btn-primary">Start 30 dager gratis</a>
+                    <p class="pricing-note">Ingen binding. Avslutt når som helst.</p>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Premium Årlig</h3>
+                        <div class="price">
+                            <span class="price-amount">kr 349,-</span>
+                            <span class="price-period">per år</span>
+                        </div>
+                        <span class="price-savings">Spar kr 119,-</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20,6 9,17 4,12"/>
+                            </svg>
+                            Alt i Premium
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20,6 9,17 4,12"/>
+                            </svg>
+                            25% rabatt
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20,6 9,17 4,12"/>
+                            </svg>
+                            Beta-tilgang til nye funksjoner
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20,6 9,17 4,12"/>
+                            </svg>
+                            Eksklusiv support-kanal
+                        </li>
+                    </ul>
+                    <a href="#" class="btn-secondary">Velg årlig</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Klar til å trene smartere?</h2>
+                <p>Last ned TrotTracker G3 gratis og start med 30 dager Premium. Bli med over 5000 travkusker som allerede bruker TrotTracker.</p>
+                <div class="cta-buttons">
+                    <a href="#" class="btn-primary btn-large">
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <polyline points="7,10 12,15 17,10"/>
+                            <line x1="12" y1="15" x2="12" y2="3"/>
+                        </svg>
+                        Last ned G3-appen
+                    </a>
+                    <a href="#produkter" class="btn-outline-light">Se alle produkter</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 6v6l4 2"/>
+                        </svg>
+                        <span>TrotTracker</span>
+                    </a>
+                    <p>Profesjonell GPS-tracking for travtrening. Utviklet i Norge for norske travkusker.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5"/>
+                                <circle cx="12" cy="12" r="4"/>
+                                <circle cx="18" cy="6" r="1"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="YouTube">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
+                                <polygon points="9.75,15.02 15.5,11.75 9.75,8.48" fill="white"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Produkter</h4>
+                    <ul>
+                        <li><a href="#">TrotTracker G3</a></li>
+                        <li><a href="#">TrotTracker G2</a></li>
+                        <li><a href="#">TrotTracker G1</a></li>
+                        <li><a href="#">Arm Case</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Brukerstøtte</a></li>
+                        <li><a href="#">Ofte stilte spørsmål</a></li>
+                        <li><a href="#">Brukerveiledning</a></li>
+                        <li><a href="#">Kontakt oss</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Juridisk</h4>
+                    <ul>
+                        <li><a href="#">Personvern</a></li>
+                        <li><a href="#">Vilkår</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 TrotTracker AS. Alle rettigheter reservert.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
